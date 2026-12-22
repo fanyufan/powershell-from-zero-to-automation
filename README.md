@@ -5,7 +5,12 @@
 ## 阅读入口
 
 - [全书目录与内容规划](manuscript/outline.md)
-- [第一篇写作指南](manuscript/part-01-plan.md)
+- [第一篇写作指南：初识 PowerShell](manuscript/part-01-plan.md)
+- [第二篇写作指南：PowerShell 语言核心](manuscript/part-02-plan.md)
+- [第三篇写作指南：编写可靠的脚本](manuscript/part-03-plan.md)
+- [第四篇写作指南：数据处理与系统管理](manuscript/part-04-plan.md)
+- [第五篇写作指南：自动化进阶与工程实践](manuscript/part-05-plan.md)
+- [第六篇写作指南：综合自动化项目](manuscript/part-06-plan.md)
 
 ## 正文
 
@@ -66,6 +71,7 @@
 manuscript/
 ├── outline.md
 ├── part-01-plan.md
+├── ... part-06-plan.md
 ├── chapters/
 │   ├── chapter-01.md
 │   └── ... chapter-24.md
